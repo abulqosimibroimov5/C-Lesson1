@@ -40,3 +40,12 @@ Console.WriteLine("Soniya" + (hour*3600));
 double price = double.Parse(Console.ReadLine());
 int count = int.Parse(Console.ReadLine());
 Console.WriteLine("Hamagi" + (price*count));
+
+//Zadacha10
+int x = Convert.ToInt32(Console.ReadLine());
+int y = Convert.ToInt32(Console.ReadLine());
+int change = x;
+x = y;
+y = change;
+Console.WriteLine("a = " + x);
+Console.WriteLine("b = " + y);
