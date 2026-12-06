@@ -1,0 +1,14 @@
+/Users/a938128000/Desktop/lesson1/bin/Debug/net10.0/lesson1
+/Users/a938128000/Desktop/lesson1/bin/Debug/net10.0/lesson1.deps.json
+/Users/a938128000/Desktop/lesson1/bin/Debug/net10.0/lesson1.runtimeconfig.json
+/Users/a938128000/Desktop/lesson1/bin/Debug/net10.0/lesson1.dll
+/Users/a938128000/Desktop/lesson1/bin/Debug/net10.0/lesson1.pdb
+/Users/a938128000/Desktop/lesson1/obj/Debug/net10.0/lesson1.GeneratedMSBuildEditorConfig.editorconfig
+/Users/a938128000/Desktop/lesson1/obj/Debug/net10.0/lesson1.AssemblyInfoInputs.cache
+/Users/a938128000/Desktop/lesson1/obj/Debug/net10.0/lesson1.AssemblyInfo.cs
+/Users/a938128000/Desktop/lesson1/obj/Debug/net10.0/lesson1.csproj.CoreCompileInputs.cache
+/Users/a938128000/Desktop/lesson1/obj/Debug/net10.0/lesson1.dll
+/Users/a938128000/Desktop/lesson1/obj/Debug/net10.0/refint/lesson1.dll
+/Users/a938128000/Desktop/lesson1/obj/Debug/net10.0/lesson1.pdb
+/Users/a938128000/Desktop/lesson1/obj/Debug/net10.0/lesson1.genruntimeconfig.cache
+/Users/a938128000/Desktop/lesson1/obj/Debug/net10.0/ref/lesson1.dll
