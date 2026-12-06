@@ -25,3 +25,9 @@ Console.WriteLine("Badina: " + (num+1));
 //Zadacha6
 int year = Convert.ToInt32(Console.ReadLine());
 Console.WriteLine("Shumo" + (2026-year));
+
+//Zadacha7
+int Odam = Convert.ToInt32(Console.ReadLine());
+int pizza = Convert.ToInt32(Console.ReadLine());
+Console.WriteLine("Har kas" + (pizza/Odam) + "kuska");
+
