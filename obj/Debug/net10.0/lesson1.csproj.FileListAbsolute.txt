@@ -12,3 +12,4 @@
 /Users/a938128000/Desktop/lesson1/obj/Debug/net10.0/lesson1.pdb
 /Users/a938128000/Desktop/lesson1/obj/Debug/net10.0/lesson1.genruntimeconfig.cache
 /Users/a938128000/Desktop/lesson1/obj/Debug/net10.0/ref/lesson1.dll
+/Users/a938128000/Desktop/lesson1/obj/Debug/net10.0/lesson1.sourcelink.json
