@@ -31,3 +31,7 @@ int Odam = Convert.ToInt32(Console.ReadLine());
 int pizza = Convert.ToInt32(Console.ReadLine());
 Console.WriteLine("Har kas" + (pizza/Odam) + "kuska");
 
+//Zadacha8
+int hour = Convert.ToInt32(Console.ReadLine());
+Console.WriteLine("Daqiqa" + (hour*60));
+Console.WriteLine("Soniya" + (hour*3600));
