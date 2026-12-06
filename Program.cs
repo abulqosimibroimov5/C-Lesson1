@@ -10,3 +10,9 @@ Console.WriteLine("Donishju: "+ name + " ");
 //Zadacha3
 string game = Console.ReadLine();
 Console.WriteLine($"Man bozii {game} dust medoram");
+
+//Zadacha4
+string b = Console.ReadLine();
+Console.WriteLine("********");
+Console.WriteLine("*"+ b +"*");
+Console.WriteLine("********");
