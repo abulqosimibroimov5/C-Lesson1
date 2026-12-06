@@ -29,9 +29,14 @@ Console.WriteLine("Shumo" + (2026-year));
 //Zadacha7
 int Odam = Convert.ToInt32(Console.ReadLine());
 int pizza = Convert.ToInt32(Console.ReadLine());
-Console.WriteLine("Har kas" + (pizza/Odam) + "kuska");
+Console.WriteLine("Har kas" + (Odam/pizza) + "kuska");
 
 //Zadacha8
 int hour = Convert.ToInt32(Console.ReadLine());
 Console.WriteLine("Daqiqa" + (hour*60));
 Console.WriteLine("Soniya" + (hour*3600));
+
+//Zadacha9
+double price = double.Parse(Console.ReadLine());
+int count = int.Parse(Console.ReadLine());
+Console.WriteLine("Hamagi" + (price*count));
