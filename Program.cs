@@ -5,7 +5,7 @@ Console.WriteLine(a + " " + a);
 //Zadacha2
 string name = Console.ReadLine();
 string surname = Console.ReadLine();
-Console.WriteLine("Donishju: "+ name + " ");
+Console.WriteLine("Donishju: "+ name + surname + " ");
 
 //Zadacha3
 string game = Console.ReadLine();
@@ -16,3 +16,8 @@ string b = Console.ReadLine();
 Console.WriteLine("********");
 Console.WriteLine("*"+ b +"*");
 Console.WriteLine("********");
+
+//Zadacha5
+int num = Convert.ToInt32(Console.ReadLine());
+Console.WriteLine("Peshina: " + (num-1));
+Console.WriteLine("Badina: " + (num+1));
